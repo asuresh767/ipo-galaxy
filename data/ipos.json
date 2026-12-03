@@ -1,9 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": null,
-  "ipos": [],
-  "observations": [],
+  "updated_at": "2026-12-03T16:46:45Z",
+  "ipos": [
+    {"id":"matangi-rubber-2026","issuer":"Matangi Rubber Limited","segment":"mainboard","sector":"auto components","status":"RHP filed","open_date":null,"close_date":null,"listing_date":null,"price_band_inr":null,"lot_size":null,"issue_size_inr":null,"parent_company":null,"sources":["matangi-sebi-rhp-2026"]},
+    {"id":"monomark-engineering-2026","issuer":"Monomark Engineering (India) Limited","segment":"mainboard","sector":"industrial engineering services","status":"RHP filed","open_date":null,"close_date":null,"listing_date":null,"price_band_inr":null,"lot_size":null,"issue_size_inr":null,"parent_company":null,"sources":["monomark-sebi-rhp-2026"]},
+    {"id":"nlc-india-renewables-2026","issuer":"NLC India Renewables Limited","segment":null,"sector":"renewable energy","status":"DRHP filed","open_date":null,"close_date":null,"listing_date":null,"price_band_inr":null,"lot_size":null,"issue_size_inr":null,"parent_company":"NLC India Limited","sources":["nlc-sebi-drhp-2026"]},
+    {"id":"il-jin-electronics-2026","issuer":"IL JIN Electronics (India) Limited","segment":null,"sector":"electronics manufacturing","status":"DRHP filed","open_date":null,"close_date":null,"listing_date":null,"price_band_inr":null,"lot_size":null,"issue_size_inr":null,"parent_company":"Amber Enterprises India Limited","sources":["iljin-sebi-drhp-2026"]}
+  ],
+  "observations": [
+    {"ipo_id":"matangi-rubber-2026","observed_at":"2026-12-03T16:46:45Z","period":"FY2026","metric":"revenue_from_operations","value":129.7596,"unit":"INR crore","source_id":"matangi-sebi-rhp-2026"},
+    {"ipo_id":"matangi-rubber-2026","observed_at":"2026-12-03T16:46:45Z","period":"FY2026","metric":"profit_after_tax","value":22.3298,"unit":"INR crore","source_id":"matangi-sebi-rhp-2026"},
+    {"ipo_id":"matangi-rubber-2026","observed_at":"2026-12-03T16:46:45Z","period":"quarter ended 2026-06-30","metric":"jk_tyre_revenue_share","value":88.67,"unit":"percent","source_id":"matangi-sebi-rhp-2026"},
+    {"ipo_id":"monomark-engineering-2026","observed_at":"2026-12-03T16:46:45Z","period":"FY2026","metric":"revenue_from_operations","value":561.8889,"unit":"INR crore","source_id":"monomark-sebi-rhp-2026"},
+    {"ipo_id":"monomark-engineering-2026","observed_at":"2026-12-03T16:46:45Z","period":"FY2026","metric":"profit_after_tax","value":25.9033,"unit":"INR crore","source_id":"monomark-sebi-rhp-2026"},
+    {"ipo_id":"monomark-engineering-2026","observed_at":"2026-12-03T16:46:45Z","period":"FY2026","metric":"cash_flow_from_operating_activities","value":8.1398,"unit":"INR crore","source_id":"monomark-sebi-rhp-2026"},
+    {"ipo_id":"nlc-india-renewables-2026","observed_at":"2026-12-03T16:46:45Z","period":"draft terms","metric":"proposed_shareholder_reservation_max","value":10,"unit":"percent of offer","source_id":"nlc-sebi-drhp-2026"},
+    {"ipo_id":"il-jin-electronics-2026","observed_at":"2026-12-03T16:46:45Z","period":"draft terms","metric":"proposed_shareholder_reservation_max","value":10,"unit":"percent of issue","source_id":"iljin-sebi-drhp-2026"}
+  ],
   "assessments": [],
   "outcomes": [],
-  "sources": []
+  "sources": [
+    {"id":"matangi-sebi-rhp-2026","url":"https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Matangi%20Rubber%20Limited-prospectus_p.pdf","title":"Matangi Rubber Limited — Abridged Prospectus","published_at":"2026-11-20","accessed_at":"2026-12-03T16:46:45Z","page":"PDF pp. 4, 9"},
+    {"id":"monomark-sebi-rhp-2026","url":"https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Monomark%20Engineering%20%28India%29%20Limited-prospectus_p.pdf","title":"Monomark Engineering (India) Limited — Abridged Prospectus","published_at":"2026-11-23","accessed_at":"2026-12-03T16:46:45Z","page":"PDF pp. 1, 6"},
+    {"id":"nlc-sebi-drhp-2026","url":"https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795590337595.pdf","title":"NLC India Renewables Limited — DRHP","published_at":"2026-11-25","accessed_at":"2026-12-03T16:46:45Z","page":"DRHP pp. 14, 70"},
+    {"id":"iljin-sebi-drhp-2026","url":"https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1794907751564.pdf","title":"IL JIN Electronics (India) Limited — DRHP","published_at":"2026-11-17","accessed_at":"2026-12-03T16:46:45Z","page":"DRHP pp. 1, 65"}
+  ]
 }
