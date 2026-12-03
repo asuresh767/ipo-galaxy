@@ -14,8 +14,8 @@ The [abridged prospectus, p. 6](https://www.sebi.gov.in/sebi_data/commondocs/nov
 
 ## Research history
 
-The 3 December 2026 tracker chat recommended waiting for final subscription information. That is a dated opinion, not a current verdict. No GMP, subscription or listing outcome is recorded here without a separately verified source.
+The 3 December 2026 analysis recorded a provisional **67/90 assessed** score with **medium-low** confidence, leaving the 10-point sentiment/comparables component unscored. It recommended waiting for final subscription information. This is a dated judgment, not a current verdict. The chat's GMP claims remain in [[Recovered IPO Decisions 2026]]; no listing outcome has been independently checked.
 
 ## Connections
 
-- [[IPO Pipeline]] · [[Infrastructure]] · [[Manufacturing]] · [[Financial Statements]] · [[Business Quality]] · [[Research Verdict]]
+- [[IPO Pipeline]] · [[Infrastructure]] · [[Manufacturing]] · [[Financial Statements]] · [[Business Quality]] · [[Research Verdict]] · [[Listing Gain Scoring]] · [[Recovered IPO Decisions 2026]]

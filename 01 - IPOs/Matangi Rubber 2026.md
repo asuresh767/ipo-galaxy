@@ -16,8 +16,8 @@ The same document says the five largest customers accounted for 98.06% of June-q
 
 ## Research history
 
-The 3 December 2026 tracker chat discussed a conditional listing-gain application and a cautious long-term view. Those were time-bound assessments, not verified outcomes; its GMP and subscription figures have not been imported because the underlying timestamped public records were not independently recovered.
+The 3 December 2026 analysis recorded a **73/100** subjective listing-gain score with **medium-low** confidence, a conditional one-lot application view and a cautious long-term view. These were time-bound judgments, not verified outcomes. Its GMP and subscription figures remain in [[Recovered IPO Decisions 2026]] as historical chat claims because the underlying timestamped public records were not independently recovered.
 
 ## Connections
 
-- [[IPO Pipeline]] · [[Manufacturing]] · [[Business Quality]] · [[Financial Statements]] · [[Research Verdict]] · [[Source Library]]
+- [[IPO Pipeline]] · [[Manufacturing]] · [[Business Quality]] · [[Financial Statements]] · [[Research Verdict]] · [[Listing Gain Scoring]] · [[Recovered IPO Decisions 2026]] · [[Source Library]]
