@@ -18,3 +18,6 @@ Start here. This vault is a public-source research system, not a live market fee
 - [[Historical Intelligence]]
 - [[Source Library]]
 - [[Weekly Intelligence]]
+- [[Listing Gain Scoring]]
+- [[Recovered IPO Decisions 2026]]
+- [[Weekly Tracker Report]]

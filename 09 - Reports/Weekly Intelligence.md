@@ -6,7 +6,7 @@ tags:
 ---
 # Weekly Intelligence
 
-Existing Monday IPO opportunity research and quota watch are intended feeders. Save dated reports only after checking public sources. No old reports imported; scheduled GitHub writes not tested. [Ingestion instructions](../docs/ingestion.md).
+The Monday IPO opportunity research and shareholder-quota watch feed dated reports. The recovered scoring and decision history is in [[Recovered IPO Decisions 2026]]. Use the [tracker workflow](../docs/tracker-workflow.md), [[Listing Gain Scoring]] and [[Weekly Tracker Report]] to prepare a new report. Check public sources before importing numeric observations. Scheduled GitHub writes are not tested; [ingestion instructions](../docs/ingestion.md) describe the manual path.
 
 ## Connections
 - [[IPO Galaxy]]
